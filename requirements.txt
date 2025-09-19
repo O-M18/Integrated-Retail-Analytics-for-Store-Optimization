@@ -1,0 +1,11 @@
+pandas
+numpy
+ipykernel
+scikit-learn
+matplotlib
+seaborn
+statsmodels
+dotenv
+mlxtend
+prophet
+
